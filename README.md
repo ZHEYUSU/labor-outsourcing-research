@@ -1,7 +1,5 @@
 # Research Assistant Portfolio
 
-**Zheyu Su**
-
 ## Research Overview
 
 As a research assistant on a cross-country labor outsourcing project, I built and maintained the OECD and additional-country data-processing pipeline for employment and value-added shares, including their annual panels. I also developed figure-generation workflows and constructed empirical moments for model calibration.
