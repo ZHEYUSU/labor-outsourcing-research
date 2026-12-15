@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="830" viewBox="0 0 1200 830" role="img" aria-labelledby="title desc">
+<title id="title">Research Workflow</title>
+<desc id="desc">Panel construction, figure generation, and empirical moments. Harmonized shares feed comparison figures; the panel supplies manuscript figures and a selected calibration input.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#536679"/></marker></defs>
+<style>text{font-family:Arial,Helvetica,sans-serif;fill:#243447}.title{font-size:28px;font-weight:700}.lane{font-size:20px;font-weight:700}.heading{font-size:18px;font-weight:700}.body{font-size:17px}.edge{fill:none;stroke:#536679;stroke-width:2;marker-end:url(#arrow)}</style>
+<rect width="1200" height="830" fill="#fff"/>
+<text x="40" y="48" class="title">Research Workflow</text>
+<rect x="40" y="82" width="324" height="646" rx="5" fill="#f7f9fb"/><text x="58" y="116" class="lane">Panel Construction</text>
+<rect x="438" y="82" width="324" height="646" rx="5" fill="#f7f9fb"/><text x="456" y="116" class="lane">Figure Generation</text>
+<rect x="836" y="82" width="324" height="646" rx="5" fill="#f7f9fb"/><text x="854" y="116" class="lane">Empirical Moments</text>
+<rect x="54" y="144" width="296" height="106" rx="4" fill="#fff" stroke="#c9d3de"/><text x="70" y="173" class="heading">OECD + national sources</text>
+<text x="70" y="202" class="body">Tables, workbooks and PDFs</text>
+<text x="70" y="226" class="body">Different codes and populations</text>
+<rect x="54" y="292" width="296" height="106" rx="4" fill="#fff" stroke="#c9d3de"/><text x="70" y="321" class="heading">Source-specific preparation</text>
+<text x="70" y="350" class="body">Map industries and coverage</text>
+<text x="70" y="374" class="body">Handle units and suppression</text>
+<rect x="54" y="440" width="296" height="106" rx="4" fill="#fff" stroke="#c9d3de"/><text x="70" y="469" class="heading">Common share definitions</text>
+<text x="70" y="498" class="body">Aggregate vs. detailed eligibility</text>
+<text x="70" y="522" class="body">Source priority; missingness</text>
+<rect x="54" y="588" width="296" height="106" rx="4" fill="#fff" stroke="#c9d3de"/><text x="70" y="617" class="heading">Cross-section + annual panel</text>
+<text x="70" y="646" class="body">Shared OECD calculations</text>
+<text x="70" y="670" class="body">Refresh only the relevant cells</text>
+<rect x="452" y="144" width="296" height="106" rx="4" fill="#fff" stroke="#c9d3de"/><text x="468" y="173" class="heading">Broad research input set</text>
+<text x="468" y="202" class="body">Shares + survey / policy inputs</text>
+<text x="468" y="226" class="body">Preserve source and time</text>
+<rect x="452" y="292" width="296" height="106" rx="4" fill="#fff" stroke="#c9d3de"/><text x="468" y="321" class="heading">Consolidated long table</text>
+<text x="468" y="350" class="body">Normalize identifiers</text>
+<text x="468" y="374" class="body">Resolve overlapping sources</text>
+<rect x="452" y="440" width="296" height="106" rx="4" fill="#fff" stroke="#c9d3de"/><text x="468" y="469" class="heading">Comparison-figure families</text>
+<text x="468" y="498" class="body">Reuse prepared inputs</text>
+<text x="468" y="522" class="body">Apply figure-specific selections</text>
+<rect x="452" y="588" width="296" height="106" rx="4" fill="#fff" stroke="#c9d3de"/><text x="468" y="617" class="heading">Selected manuscript figures</text>
+<text x="468" y="646" class="body">Panel + auxiliary inputs</text>
+<text x="468" y="670" class="body">Year selection; shared plot helpers</text>
+<rect x="850" y="144" width="296" height="106" rx="4" fill="#fff" stroke="#c9d3de"/><text x="866" y="173" class="heading">Moment source tables</text>
+<text x="866" y="202" class="body">OECD, Eurostat and CompNet</text>
+<text x="866" y="226" class="body">Separate empirical inputs</text>
+<rect x="850" y="292" width="296" height="106" rx="4" fill="#fff" stroke="#c9d3de"/><text x="866" y="321" class="heading">Align measurement concepts</text>
+<text x="866" y="350" class="body">Persons vs. employees</text>
+<text x="866" y="374" class="body">Enterprise vs. employment shares</text>
+<rect x="850" y="440" width="296" height="106" rx="4" fill="#fff" stroke="#c9d3de"/><text x="866" y="469" class="heading">Construct empirical moments</text>
+<text x="866" y="498" class="body">Align monetary scales</text>
+<text x="866" y="522" class="body">Retain source-year differences</text>
+<rect x="850" y="588" width="296" height="106" rx="4" fill="#fff" stroke="#c9d3de"/><text x="866" y="617" class="heading">Inputs for model calibration</text>
+<text x="866" y="646" class="body">Country-level moments table</text>
+<text x="866" y="670" class="body">Empirical preparation</text>
+<path d="M 202 250 L 202 292" class="edge"/>
+<path d="M 202 398 L 202 440" class="edge"/>
+<path d="M 202 546 L 202 588" class="edge"/>
+<path d="M 998 250 L 998 292" class="edge"/>
+<path d="M 998 398 L 998 440" class="edge"/>
+<path d="M 998 546 L 998 588" class="edge"/>
+<path d="M 600 250 L 600 292" class="edge"/>
+<path d="M 600 398 L 600 440" class="edge"/>
+<path d="M 350 493 L 400 493 L 400 197 L 452 197" class="edge"/>
+<path d="M 350 627 L 452 627" class="edge"/>
+<path d="M 350 665 L 388 665 L 388 778 L 1180 778 L 1180 641 L 1146 641" class="edge"/>
+<rect x="730" y="763" width="112" height="26" fill="#fff"/><text x="739" y="783" class="body">Panel share</text></svg>
